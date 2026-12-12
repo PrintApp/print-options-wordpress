@@ -3,7 +3,7 @@
  * Plugin Name: Print.App Product Options for WooCommerce
  * Plugin URI:  https://options.print.app
  * Description: Print product configurator for WooCommerce — options, live pricing, artwork upload. Prices are always re-verified server-side.
- * Version:     0.4.23
+ * Version:     0.4.24
  * Author:      Print.App
  * License:     MIT
  * Text Domain: print-app-product-options-for-woocommerce
@@ -16,7 +16,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-define('PAPO_VERSION', '0.4.23');
+define('PAPO_VERSION', '0.4.24');
 define('PAPO_PLUGIN_FILE', __FILE__);
 define('PAPO_PLUGIN_DIR', plugin_dir_path(__FILE__));
 define('PAPO_PLUGIN_URL', plugin_dir_url(__FILE__));
@@ -26,6 +26,7 @@ require_once PAPO_PLUGIN_DIR . 'includes/class-backend.php';
 require_once PAPO_PLUGIN_DIR . 'includes/class-admin.php';
 require_once PAPO_PLUGIN_DIR . 'includes/class-product-tab.php';
 require_once PAPO_PLUGIN_DIR . 'includes/class-product-config.php';
+require_once PAPO_PLUGIN_DIR . 'includes/class-translations.php';
 require_once PAPO_PLUGIN_DIR . 'includes/class-cart.php';
 require_once PAPO_PLUGIN_DIR . 'includes/class-frontend.php';
 

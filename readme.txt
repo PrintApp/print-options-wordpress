@@ -4,7 +4,7 @@ Tags: woocommerce, product options, printing, web-to-print, price calculator
 Requires at least: 6.2
 Tested up to: 7.0
 Requires PHP: 7.4
-Stable tag: 0.4.23
+Stable tag: 0.4.24
 License: MIT
 License URI: https://opensource.org/licenses/MIT
 
@@ -123,15 +123,18 @@ to a browser-computed price.
 Yes, with no product or option limits.
 
 = Can the configurator be translated? =
-Yes. Danish, German, French, Spanish, Italian, Dutch and Romanian ship with
-the plugin and follow the site language automatically. Every label the
+Yes. Danish, German, French, Spanish, Italian, Dutch, Polish, Portuguese
+(Portugal and Brazil) and Romanian ship with the plugin and follow the site language
+automatically. Every label the
 configurator renders itself ("Summary", "Add to cart", "Drop your file
 here…", validation messages) goes through WordPress translation, so for any
 other language a language pack from translate.wordpress.org, Loco Translate
 or a .po file in wp-content/languages/plugins applies. Option names, choices
-and help text come from your option set and are written in whatever language
-you type them in. To change individual labels from code, use the
-`papo_widget_strings` filter. Prices follow your WooCommerce currency
+and help text come from your option set: write them in your site's language,
+and add other languages in the builder's Translations panel. With a
+multilingual plugin such as WPML or Polylang, the configurator shows
+the translation for the language the visitor is browsing in. To change
+individual labels from code, use the `papo_widget_strings` filter. Prices follow your WooCommerce currency
 settings (symbol, position, decimal and thousand separators).
 
 = Can I show a tax note next to the price? =
@@ -189,6 +192,20 @@ truth.
 4. Every price is recomputed and signed on the server before it can reach the cart.
 
 == Changelog ==
+
+= 0.4.24 =
+* New: option sets in several languages. Give option names, choices and
+  help texts per language in the builder's Translations panel; the product
+  page follows the visitor's language (WPML and Polylang included).
+* New: the configurator speaks Polish, European Portuguese and Brazilian
+  Portuguese.
+* New: a fee per printed element. A "Per printed element" price charges
+  for each separate print of a customer's design, by its own size (a fee
+  per text or logo on a T-shirt).
+* New: a design made in Print.App shows its preview next to its name in
+  the file field, so customers see what they made.
+* Improved: the page state lists the fields their conditions hide, so
+  connected designers can drop what a hidden field asked for.
 
 = 0.4.23 =
 * New: a size field can start with a size filled in. Set a Default width

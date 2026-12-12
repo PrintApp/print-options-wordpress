@@ -131,8 +131,11 @@ class PAPO_Cart
             'verified'   => $verified,
             // Null unless the blueprint opted in AND the total splits exactly.
             'units'      => self::unit_split($config, $verified),
+            // In the language the customer chose in: the widget shows the
+            // option set's translation for the site language, so the cart
+            // line does too (PAPO_Translations mirrors the widget's pick).
             'display'    => self::display_pairs(
-                $config,
+                PAPO_Translations::localize($config, get_locale()),
                 $payload['selections'],
                 isset($payload['file']) && is_array($payload['file']) ? $payload['file'] : null,
                 $files
